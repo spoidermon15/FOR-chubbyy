@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: 'Arial';
+    background: linear-gradient(to right, #ff6a88, #ff99ac);
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 26px;
+    line-height: 1.5;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#yesBtn { background: #00c853; color: white; }
+#noBtn { background: #d50000; color: white; }
+
+img {
+    width: 260px;
+    margin-top: 20px;
+    border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="content">
+    <h1>Hi chubby 😚<br>
+    Nee enna miss panriya? 🥺💭</h1>
+
+    <img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif">
+
+    <br>
+
+    <button id="yesBtn" onclick="yesFlow()">Yes 💖</button>
+    <button id="noBtn" onclick="noFlow()">No 😏</button>
+</div>
+
+<script>
+
+// YES FLOW
+function yesFlow() {
+    document.getElementById("content").innerHTML = `
+        <h1>
+        Nanum unna romba romba miss panren dii 🫂🥺<br><br>
+        Un kitta pesanum nu daily feel varum 💭❤️<br>
+        Un voice, un smile… ellam romba miss panren 🥹👀<br><br>
+        Ne busy ah irundhalum parava illa…<br>
+        Nee enaku romba special dii 🛐💖<br><br>
+        Love youu lotsss and lotsss dii 💋🫀
+        </h1>
+
+        <img src="https://media.giphy.com/media/l2QDM9Jnim1YVILXa/giphy.gif">
+    `;
+}
+
+// NO FLOW
+function noFlow() {
+    document.getElementById("content").innerHTML = `
+        <h1>
+        Dei… poi solladha 😏💖<br>
+        Nee enna kandippa miss panra nu enaku theriyum 😌💭
+        </h1>
+
+        <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif">
+
+        <br>
+
+        <button onclick="finalYes()">Sari sari… miss panren 😚</button>
+    `;
+}
+
+// FINAL YES AFTER NO
+function finalYes() {
+    document.getElementById("content").innerHTML = `
+        <h1>
+        Atha dhaan sollanum 😌💖<br><br>
+        Nanum unna romba miss panren dii 🫂🥺<br>
+        Un kitta pesanum nu romba aasai irukum 💭❤️<br><br>
+        Un voice, un eyes… ellam enaku romba pudikum 👀💖<br><br>
+        Love youu so much dii 😘🫀
+        </h1>
+
+        <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif">
+    `;
+}
+
+</script>
+
+</body>
+</html>
